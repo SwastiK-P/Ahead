@@ -192,9 +192,6 @@ private struct PickupCard: View {
                         .foregroundStyle(.primary)
                         .lineLimit(1)
                         .contentTransition(.interpolate)
-                    Text("Or tap the map to drop a pin")
-                        .font(.caption)
-                        .foregroundStyle(.tertiary)
                 }
                 Spacer(minLength: 0)
                 Image(systemName: "chevron.up.chevron.down")
